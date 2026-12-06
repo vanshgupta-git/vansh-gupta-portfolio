@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Technology Lab (BCS 552) — 5 Redesigned Versions</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --border: #334155;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --primary: #38bdf8;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background: var(--bg);
+            color: var(--text-main);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1040px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            font-size: 20px;
+            color: #ffffff;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-align: center;
+            padding: 9px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #0f172a;
+        }
+
+        .btn-secondary {
+            background: #334155;
+            color: #ffffff;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13.5px;
+            border-top: 1px solid var(--border);
+            padding-top: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">RAJ KUMAR GOEL INSTITUTE OF TECHNOLOGY (AKTU CODE-033)</div>
+            <h1>Web Technology Lab (BCS 552)</h1>
+            <p style="color: var(--text-muted); max-width: 650px; margin: 0 auto;">
+                Explore all five distinct versions of the complete 10-experiment lab manual, featuring unique code architecture, typography, syntax highlighting, and authentic rendered visuals.
+            </p>
+        </header>
+
+        <div class="grid">
+            <!-- Version 1 -->
+            <div class="card">
+                <div>
+                    <h2>1. Professional Academic</h2>
+                    <p>Traditional academic formatting, formal IEEE-style layout, clean code blocks, and university submission ready presentation.</p>
+                </div>
+                <div class="links">
+                    <a href="version-1-professional-academic/index.html" class="btn btn-primary">Open Web Manual</a>
+                    <a href="version-1-professional-academic/README.md" class="btn btn-secondary">README.md</a>
+                </div>
+            </div>
+
+            <!-- Version 2 -->
+            <div class="card">
+                <div>
+                    <h2>2. Modern Developer</h2>
+                    <p>Modern IDE-inspired code formatting, syntax highlighting, dark mode cards, developer-oriented hierarchy, and clean output visualization.</p>
+                </div>
+                <div class="links">
+                    <a href="version-2-modern-developer/index.html" class="btn btn-primary">Open Web Manual</a>
+                    <a href="version-2-modern-developer/README.md" class="btn btn-secondary">README.md</a>
+                </div>
+            </div>
+
+            <!-- Version 3 -->
+            <div class="card">
+                <div>
+                    <h2>3. Minimal & Premium</h2>
+                    <p>Swiss minimalist design, pure white background, generous whitespace, elegant typography, and premium technical document layout.</p>
+                </div>
+                <div class="links">
+                    <a href="version-3-minimal-premium/index.html" class="btn btn-primary">Open Web Manual</a>
+                    <a href="version-3-minimal-premium/README.md" class="btn btn-secondary">README.md</a>
+                </div>
+            </div>
+
+            <!-- Version 4 -->
+            <div class="card">
+                <div>
+                    <h2>4. Colorful Educational</h2>
+                    <p>Interactive pedagogical tutorial format with color-coded technology stacks, clear explanations, and vibrant visual hierarchy.</p>
+                </div>
+                <div class="links">
+                    <a href="version-4-colorful-educational/index.html" class="btn btn-primary">Open Web Manual</a>
+                    <a href="version-4-colorful-educational/README.md" class="btn btn-secondary">README.md</a>
+                </div>
+            </div>
+
+            <!-- Version 5 -->
+            <div class="card">
+                <div>
+                    <h2>5. Creative Technical</h2>
+                    <p>Futuristic cyberpunk HUD engineering dossier, neon telemetry accents, dark obsidian panels, and advanced systems-style presentation.</p>
+                </div>
+                <div class="links">
+                    <a href="version-5-creative-technical/index.html" class="btn btn-primary">Open Web Manual</a>
+                    <a href="version-5-creative-technical/README.md" class="btn btn-secondary">README.md</a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            Department of Computer Science & Engineering &bull; Raj Kumar Goel Institute of Technology, Ghaziabad &bull; 100% Content Preserved
+        </footer>
+    </div>
+</body>
+</html>

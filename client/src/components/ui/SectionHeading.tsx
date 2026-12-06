@@ -2,16 +2,16 @@ const SectionHeading = ({
   children,
   className = "",
 }: {
-  children: React.ReactNode
-  className?: string
+  children: React.ReactNode;
+  className?: string;
 }) => {
   return (
     <div>
-      <h1 className={`font-hero text-7xl  m-8 mx-3 ${className}`}>
+      <h2 className={`font-hero text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight ${className}`}>
         {children}
-      </h1>
+      </h2>
     </div>
-  )
-}
+  );
+};
 
-export default SectionHeading
+export default SectionHeading;

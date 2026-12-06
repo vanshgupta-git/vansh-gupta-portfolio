@@ -1,0 +1,96 @@
+/* ============================================================
+   SYS::THEME::CREATIVE_TECHNICAL :: RKGIT PORTAL MODULE
+   ============================================================ */
+
+:root {
+    --bg-dark: #0a0e17;
+    --neon-blue: #007BFF;
+    --neon-cyan: #00f0ff;
+    --text-bright: #e2e8f0;
+    --text-dim: #94a3b8;
+    --panel-border: rgba(0, 123, 255, 0.35);
+}
+
+body {
+    font-family: 'Space Grotesk', -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-dark);
+    color: var(--text-bright);
+}
+
+header {
+    background: linear-gradient(90deg, #051937, #007BFF, #004d7a);
+    color: white;
+    padding: 16px 0;
+    text-align: center;
+    border-bottom: 2px solid var(--neon-cyan);
+    letter-spacing: 0.5px;
+}
+
+nav {
+    background: #0f172a;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a {
+    color: var(--text-dim);
+    padding: 8px 20px;
+    text-decoration: none;
+    font-family: monospace;
+    transition: color 0.2s, background 0.2s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--neon-cyan);
+    background: rgba(0, 240, 255, 0.1);
+    border-radius: 4px;
+}
+
+.container {
+    max-width: 820px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #111827;
+    box-shadow: 0 0 20px rgba(0, 123, 255, 0.2);
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--neon-cyan);
+    font-family: monospace;
+    border-bottom: 1px solid var(--panel-border);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+section {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+}
+
+h3 {
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+p {
+    color: var(--text-dim);
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background: #0f172a;
+    color: #64748b;
+    border-top: 1px solid var(--panel-border);
+    font-size: 13px;
+}

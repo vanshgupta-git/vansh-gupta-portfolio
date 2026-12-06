@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Lesson 2: Form Controls, Semantic Input Types and Accessible Form Design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entry Form for Student Details</title>
+    <link rel="StyleSheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Entry Form</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="computer-science">Computer Science</option>
+                <option value="mechanical-engineering">Mechanical Engineering</option>
+                <option value="electrical-engineering">Electrical Engineering</option>
+                <option value="civil-engineering">Civil Engineering</option>
+            </select>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>

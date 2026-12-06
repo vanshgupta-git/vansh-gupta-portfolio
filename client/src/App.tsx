@@ -1,74 +1,58 @@
-import MarqueeStrip from "./components/layout/MarqueeStrip";
 import Navbar from "./components/layout/Navbar";
-import About from "./components/sections/About";
-import GithubStats from "./components/sections/GithubStats";
+import Footer from "./components/layout/Footer";
+
 import Hero from "./components/sections/Hero";
-import Projects from "./components/sections/Projects";
-import Skills from "./components/sections/Skills";
+import About from "./components/sections/About";
 import WorkingProcess from "./components/sections/WorkingProcess";
+import Projects from "./components/sections/Projects";
+import GithubStats from "./components/sections/GithubStats";
+import Skills from "./components/sections/Skills";
+import DSA from "./components/sections/DSA";
+import Contact from "./components/sections/Contact";
 
 const App = () => {
   return (
-    <div>
-      {/* Sticky Navbar */}
-      <header className="sticky top-2 z-50 flex justify-center">
-        <Navbar />
-      </header>
+    <div className="min-h-screen bg-white text-gray-900 overflow-x-clip">
+      <Navbar />
 
-      <main>
-        {/* Hero */}
-        <section
-          id="home"
-          className="relative min-h-screen p-5"
-        >
+      <main className="overflow-x-clip">
+        <section id="home" className="relative z-20 min-h-screen flex flex-col justify-center">
           <Hero />
-
-          {/* Overlapping Marquee */}
-          <div className="absolute bottom-0 left-1/2 z-20 w-[115%] -translate-x-1/2 translate-y-1/2">
-            <MarqueeStrip />
-          </div>
         </section>
 
-        {/* About */}
         <section
           id="about"
-          className="
-            min-h-screen
-            bg-sky-100
-            p-5
-            bg-[radial-gradient(circle,#cbd5e1_1.3px,transparent_1px)]
-            bg-[size:40px_40px]
-          "
+          className="min-h-screen bg-sky-100 bg-[radial-gradient(circle,#cbd5e1_1.3px,transparent_1px)] bg-[size:40px_40px]"
         >
           <About />
         </section>
 
-        {/* Working Process */}
-        <section
-          id="working-process"
-          className="min-h-screen bg-black"
-        >
+        <section id="working-process" className="min-h-screen bg-[#0b0b0b]">
           <WorkingProcess />
         </section>
 
-        {/* Project */}
-        <section id="working-process"
-          className="min-h-screen bg-white">
+        <section id="projects" className="min-h-screen bg-white">
           <Projects />
         </section>
 
-        {/* Github Stats */}
-        <section id="github-stats"
-        className="min-h-screen">
+        <section id="github-stats" className="min-h-screen bg-black">
           <GithubStats />
         </section>
 
-        {/* Skills */}
-        <section id="skills"
-        className="min-h-screen bg-white">
+        <section id="skills" className="min-h-screen bg-white">
           <Skills />
         </section>
+
+        <section id="dsa" className="relative z-20 min-h-screen bg-white flex flex-col justify-center">
+          <DSA />
+        </section>
+
+        <section id="contact" className="min-h-screen bg-white">
+          <Contact />
+        </section>
       </main>
+
+      <Footer />
     </div>
   );
 };

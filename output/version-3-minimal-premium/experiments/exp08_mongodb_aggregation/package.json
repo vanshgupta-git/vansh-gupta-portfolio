@@ -1,0 +1,9 @@
+{
+  "name": "mongodb-aggregation-lab",
+  "version": "1.0.0",
+  "description": "MongoDB aggregation framework for grouping, filtering, and sorting",
+  "main": "aggregate-users.js",
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  }
+}
