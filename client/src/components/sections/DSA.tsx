@@ -7,13 +7,13 @@ const DSA = () => {
 
   return (
     <>
-      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 pb-28 sm:pb-36">
+      <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-16 md:pt-20 pb-28 sm:pb-32 md:pb-36">
         <SectionHeading>
           DSA
         </SectionHeading>
 
         <div>
-          <p className="text-base sm:text-lg md:text-xl text-gray-800 leading-relaxed mt-4 sm:mt-6 max-w-4xl">
+          <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-800 leading-relaxed mt-4 sm:mt-6 max-w-4xl">
             Problem-solving is an important part of my development journey.
             I regularly practice Data Structures and Algorithms to improve
             my logical thinking, coding efficiency, and problem-solving skills.
@@ -23,7 +23,7 @@ const DSA = () => {
             <iframe
               src={profileUrl}
               title="Vansh Gupta - Codolio Profile"
-              className="w-full h-[550px] sm:h-[750px] md:h-[950px] border-0 bg-white"
+              className="w-full h-[460px] sm:h-[680px] md:h-[850px] lg:h-[950px] border-0 bg-white"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
             />

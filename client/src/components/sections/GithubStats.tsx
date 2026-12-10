@@ -116,7 +116,7 @@ const GithubStats: React.FC = () => {
 
   if (status === "error") {
     return (
-      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 text-white text-center">
+      <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 md:py-20 text-white text-center">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
           GitHub <span className="text-blue-500">Activity</span>
         </h2>
@@ -139,32 +139,32 @@ const GithubStats: React.FC = () => {
   }
 
   return (
-    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 text-white">
+    <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 md:py-20 text-white">
       <div className="text-center mb-10 sm:mb-12">
-        <p className="text-blue-400 uppercase tracking-[0.3em] text-xs sm:text-sm mb-3">
+        <p className="text-blue-400 uppercase tracking-[0.2em] sm:tracking-[0.3em] text-xs sm:text-sm mb-3">
           Open Source
         </p>
-        <h2 className="text-4xl sm:text-6xl md:text-7xl font-hero">
+        <h2 className="text-[clamp(2rem,7vw,4.5rem)] leading-[1.1] font-hero">
           GitHub <span className="text-blue-500">Activity</span>
         </h2>
-        <p className="text-gray-400 mt-4 text-sm sm:text-base">
+        <p className="text-gray-400 mt-4 text-sm sm:text-base max-w-xl mx-auto">
           My coding activity, repositories and open-source contributions.
         </p>
       </div>
 
       <div className="bg-[#020617] border border-gray-800 rounded-2xl p-4 sm:p-6 mb-6">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-4 sm:gap-5">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-5 sm:gap-6">
+          <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5 text-center sm:text-left min-w-0">
             <img
               src={`https://github.com/${username}.png`}
               alt={`${username} GitHub avatar`}
               className="w-16 h-16 sm:w-20 sm:h-20 rounded-full border-2 border-blue-500 shrink-0"
             />
-            <div>
-              <h3 className="text-lg sm:text-xl font-bold">
+            <div className="min-w-0">
+              <h3 className="text-lg sm:text-xl font-bold break-words">
                 {user?.name || "Vansh Gupta"}
               </h3>
-              <p className="text-gray-400 text-sm">@{username}</p>
+              <p className="text-gray-400 text-sm break-all">@{username}</p>
               <p className="text-gray-500 text-xs sm:text-sm mt-1">
                 {user?.bio || "Computer Science Undergraduate"}
               </p>
@@ -186,10 +186,10 @@ const GithubStats: React.FC = () => {
         {stats.map((stat) => (
           <div
             key={stat.label}
-            className="bg-[#020617] border border-gray-800 rounded-2xl p-4 sm:p-5 hover:border-blue-500 transition"
+            className="bg-[#020617] border border-gray-800 rounded-2xl p-4 xl:p-5 hover:border-blue-500 transition min-w-0"
           >
             <div className="text-xl sm:text-2xl mb-2 sm:mb-3">{stat.icon}</div>
-            <p className="text-xl sm:text-2xl font-bold">
+            <p className="text-lg sm:text-xl xl:text-2xl font-bold break-words">
               {status === "loading" ? (
                 <span className="inline-block w-10 h-6 bg-gray-800 rounded animate-pulse" />
               ) : (
@@ -201,20 +201,22 @@ const GithubStats: React.FC = () => {
         ))}
       </div>
 
-      <div className="bg-[#020617] border border-gray-800 rounded-2xl p-4 sm:p-6 mb-6 overflow-x-auto">
+      <div className="bg-[#020617] border border-gray-800 rounded-2xl p-4 sm:p-6 mb-6">
         <h3 className="text-lg sm:text-xl font-bold mb-2">Contribution Activity</h3>
         <p className="text-gray-500 text-xs sm:text-sm mb-6">
           My GitHub contributions over the past year.
         </p>
 
-        <div className="min-w-[700px]">
-          <GitHubCalendar
-            username={username}
-            colorScheme="dark"
-            blockSize={12}
-            blockMargin={4}
-            fontSize={13}
-          />
+        <div className="overflow-x-auto pb-2">
+          <div className="min-w-[700px]">
+            <GitHubCalendar
+              username={username}
+              colorScheme="dark"
+              blockSize={12}
+              blockMargin={4}
+              fontSize={13}
+            />
+          </div>
         </div>
       </div>
 
@@ -252,13 +254,15 @@ const GithubStats: React.FC = () => {
                 href={repo.html_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-gray-800 rounded-xl p-5 hover:border-blue-500 transition"
+                className="border border-gray-800 rounded-xl p-4 sm:p-5 hover:border-blue-500 transition min-w-0"
               >
-                <h4 className="font-semibold text-base sm:text-lg">{repo.name}</h4>
-                <p className="text-gray-500 text-xs sm:text-sm mt-2">
+                <h4 className="font-semibold text-base sm:text-lg break-words">
+                  {repo.name}
+                </h4>
+                <p className="text-gray-500 text-xs sm:text-sm mt-2 break-words">
                   {repo.description || "No description available."}
                 </p>
-                <div className="flex gap-4 mt-4 text-xs sm:text-sm text-gray-500">
+                <div className="flex flex-wrap gap-3 sm:gap-4 mt-4 text-xs sm:text-sm text-gray-500">
                   <span>{repo.language || "Code"}</span>
                   <span>⭐ {repo.stargazers_count}</span>
                   <span>🍴 {repo.forks_count}</span>

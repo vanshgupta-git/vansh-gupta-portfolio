@@ -5,30 +5,30 @@ import { ArrowUpRight } from "lucide-react";
 
 const Contact = () => {
   return (
-    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 pb-12 sm:pb-20">
+    <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-16 sm:pb-24">
       <SectionHeading>
         Contact
       </SectionHeading>
 
       <div className="mt-4 sm:mt-6">
-        <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
+        <h3 className="text-xl sm:text-3xl md:text-4xl font-bold text-gray-900">
           Let's build something intelligent.
         </h3>
 
-        <p className="text-base sm:text-lg md:text-xl text-gray-700 mt-3 max-w-2xl">
+        <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-700 mt-3 max-w-2xl leading-relaxed">
           Have an AI project, internship opportunity, research idea,
           software product, or ambitious engineering challenge?
           Let's talk.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 mt-8 md:mt-12">
-        <div className="flex flex-col">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-16 mt-8 md:mt-12">
+        <div className="flex flex-col min-w-0">
           <div className="border-t border-gray-300 py-4 sm:py-5">
             <h4 className="text-xs tracking-widest text-gray-500 mb-2 uppercase">
               Email
             </h4>
-            <p className="text-base sm:text-lg text-gray-900">
+            <p className="text-sm sm:text-base md:text-lg text-gray-900 break-all">
               vansh51534@gmail.com
             </p>
           </div>
@@ -37,7 +37,7 @@ const Contact = () => {
             <h4 className="text-xs tracking-widest text-gray-500 mb-2 uppercase">
               Phone
             </h4>
-            <p className="text-base sm:text-lg text-gray-900">
+            <p className="text-sm sm:text-base md:text-lg text-gray-900">
               +91 90122 61248
             </p>
           </div>
@@ -46,7 +46,7 @@ const Contact = () => {
             <h4 className="text-xs tracking-widest text-gray-500 mb-2 uppercase">
               Availability
             </h4>
-            <p className="text-sm text-gray-600 max-w-md">
+            <p className="text-sm text-gray-600 max-w-md leading-relaxed">
               Open to internships, Web Development opportunities, research,
               and technical collaborations.
             </p>

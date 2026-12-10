@@ -5,25 +5,25 @@ import MarqueeStrip from "../ui/MarqueeStrip";
 const Hero = () => {
   return (
     <>
-      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16 flex-1 flex items-center">
-        <div className="w-full flex flex-col-reverse md:flex-row justify-between items-center gap-8 md:gap-12">
-          <div className="flex flex-col justify-around gap-6 sm:gap-8 md:gap-10 text-center md:text-left items-center md:items-start max-w-xl">
+      <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-24 sm:pt-12 sm:pb-28 md:py-24 lg:py-28 flex-1 flex items-center">
+        <div className="w-full flex flex-col-reverse md:flex-row justify-between items-center gap-8 md:gap-10 lg:gap-14">
+          <div className="flex flex-col justify-around gap-5 sm:gap-7 md:gap-8 lg:gap-10 text-center md:text-left items-center md:items-start max-w-xl">
             <SectionHeading>
               CREATIVE WEB -DEVELOPER
             </SectionHeading>
 
-            <p className="font-text text-base sm:text-lg text-gray-700 leading-relaxed">
+            <p className="font-text text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed max-w-lg">
               Third-year CSE student turning code into real products — full-stack builds with React and Node, sharpened by a steady grind on DSA.
             </p>
 
             <Button
               title="About Me"
               href="#about"
-              className="bg-black hover:bg-gray-800 px-5 py-3 text-base sm:text-lg text-white transition w-fit"
+              className="bg-black hover:bg-gray-800 px-5 py-2.5 sm:py-3 text-sm sm:text-base lg:text-lg text-white transition w-fit"
             />
           </div>
 
-          <div className="relative w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 group shrink-0">
+          <div className="relative w-[min(68vw,15rem)] sm:w-68 md:w-76 lg:w-92 xl:w-96 aspect-square group shrink-0">
             <img
               className="w-full h-full object-cover rounded-3xl group-hover:scale-105 transition-all duration-300"
               src="/me.png"

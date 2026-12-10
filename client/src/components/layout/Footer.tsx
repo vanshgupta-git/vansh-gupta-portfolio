@@ -3,8 +3,8 @@ import { ArrowUpRight } from "lucide-react";
 const Footer = () => {
   return (
     <footer className="bg-[#101722] text-white pt-12 sm:pt-16 pb-8 overflow-hidden">
-      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-12 sm:mb-16">
+      <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="mb-10 sm:mb-16">
           <p className="text-[10px] tracking-widest text-gray-400 mb-3 sm:mb-4">
             HAVE AN AMBITIOUS IDEA?
           </p>
@@ -23,7 +23,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-700"></div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 py-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 py-8">
           <div>
             <div className="flex items-center gap-3 mb-4">
               <span className="text-2xl font-light">
@@ -32,7 +32,7 @@ const Footer = () => {
               <span className="text-sm font-medium">Vansh Gupta</span>
             </div>
 
-            <p className="text-xs text-gray-400">
+            <p className="text-xs text-gray-400 leading-relaxed">
               Full Stack Development · Web Developer · Problem Solver
             </p>
           </div>
@@ -92,21 +92,21 @@ const Footer = () => {
 
         <div className="flex flex-col items-center justify-center py-6 sm:py-8 select-none overflow-hidden">
           <span
-            className="text-[18vw] sm:text-[16vw] md:text-[13vw] leading-[0.85] font-bold tracking-tight text-transparent text-center"
+            className="text-[clamp(3.25rem,16vw,13rem)] leading-[0.85] font-bold tracking-tight text-transparent text-center"
             style={{ WebkitTextStroke: "1px #343B46" }}
           >
             VANSH
           </span>
 
           <span
-            className="text-[18vw] sm:text-[16vw] md:text-[13vw] leading-[0.85] font-bold tracking-tight text-transparent text-center"
+            className="text-[clamp(3.25rem,16vw,13rem)] leading-[0.85] font-bold tracking-tight text-transparent text-center"
             style={{ WebkitTextStroke: "1px #343B46" }}
           >
             GUPTA
           </span>
         </div>
 
-        <div className="border-t border-gray-700 mt-4 sm:mt-6 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-[10px] text-gray-400">
+        <div className="border-t border-gray-700 mt-4 sm:mt-6 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-[10px] text-gray-400 text-center sm:text-left">
           <p>© 2026 Vansh Gupta. All rights reserved.</p>
           <p>Designed & engineered with care.</p>
         </div>

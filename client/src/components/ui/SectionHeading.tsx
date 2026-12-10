@@ -7,7 +7,9 @@ const SectionHeading = ({
 }) => {
   return (
     <div>
-      <h2 className={`font-hero text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight ${className}`}>
+      <h2
+        className={`font-hero text-[clamp(1.75rem,5.5vw+0.5rem,4.5rem)] leading-[1.1] break-words ${className}`}
+      >
         {children}
       </h2>
     </div>

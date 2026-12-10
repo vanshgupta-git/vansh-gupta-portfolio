@@ -16,12 +16,12 @@ const Button = ({
   if (href) {
     return (
       <a
-        className={`inline-flex items-center justify-between gap-2 rounded-full border border-black cursor-pointer ${className}`}
+        className={`inline-flex items-center justify-between gap-2 rounded-full border border-black cursor-pointer whitespace-nowrap ${className}`}
         href={href}
         onClick={onClick}
       >
         <span>{title}</span>
-        <ArrowRight size={18} />
+        <ArrowRight className="w-4 h-4 sm:w-[18px] sm:h-[18px] shrink-0" />
       </a>
     );
   }
@@ -29,11 +29,11 @@ const Button = ({
   return (
     <button
       type="button"
-      className={`inline-flex items-center justify-between gap-2 rounded-full border border-black cursor-pointer ${className}`}
+      className={`inline-flex items-center justify-between gap-2 rounded-full border border-black cursor-pointer whitespace-nowrap ${className}`}
       onClick={onClick}
     >
       <span>{title}</span>
-      <ArrowRight size={18} />
+      <ArrowRight className="w-4 h-4 sm:w-[18px] sm:h-[18px] shrink-0" />
     </button>
   );
 };

@@ -16,38 +16,38 @@ const App = () => {
       <Navbar />
 
       <main className="overflow-x-clip">
-        <section id="home" className="relative z-20 min-h-screen flex flex-col justify-center">
+        <section id="home" className="relative z-20 min-h-[calc(100svh-4.5rem)] md:min-h-screen flex flex-col justify-center">
           <Hero />
         </section>
 
         <section
           id="about"
-          className="min-h-screen bg-sky-100 bg-[radial-gradient(circle,#cbd5e1_1.3px,transparent_1px)] bg-[size:40px_40px]"
+          className="md:min-h-screen bg-sky-100 bg-[radial-gradient(circle,#cbd5e1_1.3px,transparent_1px)] bg-[size:40px_40px]"
         >
           <About />
         </section>
 
-        <section id="working-process" className="min-h-screen bg-[#0b0b0b]">
+        <section id="working-process" className="md:min-h-screen bg-[#0b0b0b]">
           <WorkingProcess />
         </section>
 
-        <section id="projects" className="min-h-screen bg-white">
+        <section id="projects" className="md:min-h-screen bg-white">
           <Projects />
         </section>
 
-        <section id="github-stats" className="min-h-screen bg-black">
+        <section id="github-stats" className="md:min-h-screen bg-black">
           <GithubStats />
         </section>
 
-        <section id="skills" className="min-h-screen bg-white">
+        <section id="skills" className="md:min-h-screen bg-white">
           <Skills />
         </section>
 
-        <section id="dsa" className="relative z-20 min-h-screen bg-white flex flex-col justify-center">
+        <section id="dsa" className="relative z-20 md:min-h-screen bg-white flex flex-col justify-center">
           <DSA />
         </section>
 
-        <section id="contact" className="min-h-screen bg-white">
+        <section id="contact" className="md:min-h-screen bg-white">
           <Contact />
         </section>
       </main>

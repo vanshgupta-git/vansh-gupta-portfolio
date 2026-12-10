@@ -14,11 +14,17 @@ const Card = ({
   className?: string;
 }) => {
   return (
-    <div className={`flex flex-col sm:flex-row justify-between gap-5 p-5 sm:p-6 border border-gray-200 rounded-2xl shadow-lg bg-amber-50 ${className}`}>
-      <div className="flex flex-col justify-between gap-3">
+    <div
+      className={`flex flex-col sm:flex-row lg:flex-col xl:flex-row justify-between gap-4 sm:gap-5 p-4 sm:p-6 border border-gray-200 rounded-2xl shadow-lg bg-amber-50 ${className}`}
+    >
+      <div className="flex flex-col justify-between gap-3 min-w-0">
         <div>
-          <h3 className="text-base sm:text-lg font-bold text-gray-900">{title}</h3>
-          <p className="text-sm text-gray-700 mt-1">{description}</p>
+          <h3 className="text-base sm:text-lg font-bold text-gray-900 break-words">
+            {title}
+          </h3>
+          <p className="text-sm text-gray-700 mt-1.5 leading-relaxed">
+            {description}
+          </p>
         </div>
 
         <a
@@ -33,7 +39,7 @@ const Card = ({
       </div>
 
       <img
-        className="w-full sm:w-44 md:w-52 h-40 sm:h-36 md:h-44 object-contain rounded-xl shadow-md shrink-0"
+        className="w-full sm:w-52 md:w-64 lg:w-full xl:w-52 aspect-video object-contain rounded-xl shadow-md shrink-0 bg-white/60"
         src={projectImage}
         alt={title}
       />
