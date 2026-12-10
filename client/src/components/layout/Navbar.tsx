@@ -8,7 +8,7 @@ const Navbar = () => {
   return (
     <header className="sticky top-2 z-50 w-full">
       <div className="w-full max-w-6xl 2xl:max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
-        <nav className="flex justify-between items-center gap-2 bg-white shadow-md py-2.5 sm:py-3 px-3 sm:px-6 lg:px-8 rounded-full md:rounded-3xl">
+        <nav className="flex justify-between items-center gap-2 bg-white outline shadow-md py-2.5 sm:py-3 px-3 sm:px-6 lg:px-8 rounded-full md:rounded-3xl">
           <div className="flex gap-1.5 sm:gap-3 items-center min-w-0">
             <img
               className="w-7 h-7 sm:w-9 sm:h-9 md:w-10 md:h-10 shrink-0"

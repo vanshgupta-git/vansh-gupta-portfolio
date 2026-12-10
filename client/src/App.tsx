@@ -12,7 +12,7 @@ import Contact from "./components/sections/Contact";
 
 const App = () => {
   return (
-    <div className="min-h-screen bg-white text-gray-900 overflow-x-clip">
+    <div className="min-h-screen text-gray-900 overflow-x-clip">
       <Navbar />
 
       <main className="overflow-x-clip">
